@@ -1,1 +1,1 @@
-Line 1 from User 1 (branch-X)
+Line 1 resolved
